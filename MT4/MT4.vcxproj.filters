@@ -68,6 +68,18 @@
     <ClCompile Include="ui\FollowDebugUi.cpp">
       <Filter>Ui</Filter>
     </ClCompile>
+    <ClCompile Include="object\BezierRoad.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="object\CurveCar.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="scene\GameScene.cpp">
+      <Filter>Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\CurveSpeedDebugUi.cpp">
+      <Filter>Ui</Filter>
+    </ClCompile>
     <ClCompile Include="C:\KamataEngine\Adapter\Novice.cpp">
       <Filter>KamataEngine\Adapter</Filter>
     </ClCompile>
@@ -190,6 +202,18 @@
       <Filter>Scene</Filter>
     </ClInclude>
     <ClInclude Include="ui\FollowDebugUi.h">
+      <Filter>Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="object\BezierRoad.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="object\CurveCar.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="scene\GameScene.h">
+      <Filter>Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\CurveSpeedDebugUi.h">
       <Filter>Ui</Filter>
     </ClInclude>
   </ItemGroup>
