@@ -29,6 +29,12 @@
     <Filter Include="KamataEngine\Adapter">
       <UniqueIdentifier>{c6468eb4-788b-4a83-b207-a5f4804e56c5}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Animation">
+      <UniqueIdentifier>{1a2b3c4d-0006-4000-9000-000000000006}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Component">
+      <UniqueIdentifier>{1a2b3c4d-0007-4000-9000-000000000007}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp" />
@@ -78,6 +84,18 @@
       <Filter>Scene</Filter>
     </ClCompile>
     <ClCompile Include="ui\CurveSpeedDebugUi.cpp">
+      <Filter>Ui</Filter>
+    </ClCompile>
+    <ClCompile Include="animation\Keyframe.cpp">
+      <Filter>Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="component\KeyframeAnimationComponent.cpp">
+      <Filter>Component</Filter>
+    </ClCompile>
+    <ClCompile Include="object\AnimatedBox.cpp">
+      <Filter>Object</Filter>
+    </ClCompile>
+    <ClCompile Include="ui\KeyframeAnimationDebugUi.cpp">
       <Filter>Ui</Filter>
     </ClCompile>
     <ClCompile Include="C:\KamataEngine\Adapter\Novice.cpp">
@@ -214,6 +232,18 @@
       <Filter>Scene</Filter>
     </ClInclude>
     <ClInclude Include="ui\CurveSpeedDebugUi.h">
+      <Filter>Ui</Filter>
+    </ClInclude>
+    <ClInclude Include="animation\Keyframe.h">
+      <Filter>Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="component\KeyframeAnimationComponent.h">
+      <Filter>Component</Filter>
+    </ClInclude>
+    <ClInclude Include="object\AnimatedBox.h">
+      <Filter>Object</Filter>
+    </ClInclude>
+    <ClInclude Include="ui\KeyframeAnimationDebugUi.h">
       <Filter>Ui</Filter>
     </ClInclude>
   </ItemGroup>

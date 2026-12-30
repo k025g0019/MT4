@@ -1,9 +1,8 @@
 ﻿#pragma once
 
-#include "../object/BezierRoad.h"
-#include "../object/CurveCar.h"
+#include "../object/AnimatedBox.h"
 
-// 曲線上の進み方による速さの違いを比較するシーン。
+// 位置と回転を別チャンネルで補間するキーフレームアニメーションのシーン。
 class GameScene {
 public:
 	void Initialize();
@@ -12,7 +11,5 @@ public:
 
 private:
 	static constexpr float kDeltaTime = 1.0f / 60.0f;
-	BezierRoad road_;
-	CurveCar carA_;
-	CurveCar carB_;
+	AnimatedBox box_;
 };

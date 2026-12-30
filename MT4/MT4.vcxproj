@@ -205,6 +205,10 @@ copy "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(TargetDir)dx
     <ClCompile Include="object\CurveCar.cpp" />
     <ClCompile Include="scene\GameScene.cpp" />
     <ClCompile Include="ui\CurveSpeedDebugUi.cpp" />
+    <ClCompile Include="animation\Keyframe.cpp" />
+    <ClCompile Include="component\KeyframeAnimationComponent.cpp" />
+    <ClCompile Include="object\AnimatedBox.cpp" />
+    <ClCompile Include="ui\KeyframeAnimationDebugUi.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\DirectXGame\3d\Camera.h" />
@@ -253,6 +257,10 @@ copy "$(WindowsSdkDir)bin\$(TargetPlatformVersion)\x64\dxil.dll" "$(TargetDir)dx
     <ClInclude Include="object\CurveCar.h" />
     <ClInclude Include="scene\GameScene.h" />
     <ClInclude Include="ui\CurveSpeedDebugUi.h" />
+    <ClInclude Include="animation\Keyframe.h" />
+    <ClInclude Include="component\KeyframeAnimationComponent.h" />
+    <ClInclude Include="object\AnimatedBox.h" />
+    <ClInclude Include="ui\KeyframeAnimationDebugUi.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
